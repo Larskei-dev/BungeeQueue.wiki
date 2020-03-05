@@ -1,6 +1,6 @@
 ### Welcome to the BungeeQueue wiki!
 
-##Using Spigot plugins to sudo or force the player into the queue
+## Using Spigot plugins to sudo or force the player into the queue
 In order to do this you need a specialized CommandSender Plugin in order to send commands from a spigot server into bungeecord here is a free resource that can do that for your
 
 https://www.spigotmc.org/resources/commandbrothers-%C2%BB-send-console-commands-from-bukkit-to-bungeecord.44901/
