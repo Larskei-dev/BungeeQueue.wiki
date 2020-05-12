@@ -13,3 +13,12 @@ PLEASE make sure that you READ THE DOCUMENTATION for the plugin listed above, it
 If you want to add features/cutsomization to bungeequeue you can download the entire source folder on this github page, or simply add the bungeequeue.jar into your library and you can add players too the queue using the initiateMove method has 2 requirements to run, a ProxiedPlayer player object of the player you want to be queued, and a String serverTarget which is the name of the server you want them to be moved too.
 
 
+###Terms of Service
+While you are welcome to download and modify BungeeQueue as much as you want, I do have stipulations to it.
+
+1) Modified versions of bungeequeue cannot be posted on spigot, as your own or as me listed as an author without specific personal approval.
+2) You may not remove my author markings inside of bungeequeue, such as inside of the main class, and in the plugin.yml
+3) If you modify the plugin you will not be given support for it, I do not want to deal with your code or modifications to this plugin.
+4) You cannot sell your fork for any form of money or monetary currency
+5) You may not rebrand BungeeQueue and claim it as your own (That is basically plagiarism)
+
